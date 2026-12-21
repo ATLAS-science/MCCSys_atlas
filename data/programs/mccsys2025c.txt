@@ -1,0 +1,11 @@
+# MCCSys 2025 (3rd MCCSys), held with ISCA 2025
+# source: https://events.safari.ethz.ch/isca25-MCCSys/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Memory-Centric Computing | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk A Near-DRAM Accelerator for Compiler-Generated Fully Homomorphic Encryption Applications | Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}
+@talk Processing-Using-Memory Systems for Bulk Bitwise Operations | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk PuDHammer: Experimental Analysis of Read Disturbance Effects of Processing-using-DRAM in Real DRAM Chips | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk Processing-Near-Memory Architectures: Developments from Industry & Academia | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk PIMDAL: Mitigating the Memory Bottleneck in Data Analytics using a Real Processing-in-Memory System | Manos Frouzakis {Manos Frouzakis Dblpdgfxijbg}
+@talk Processing-Near-Storage & Processing-Using-Storage | Mohammad Sadrosadati {Mohammad Sadrosadati Dblpbgbxajae}

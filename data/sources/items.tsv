@@ -1,0 +1,70 @@
+# One row per programme item of MCCSys. Read by tools/import_items.py. edition: the year; the second edition of the same year is 2025b, the third 2025c.
+edition	kind	title	people	source
+2025	talk	Recent Advances in Processing-in-DRAM	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	Processing-Near-Memory Systems: Developments from Academia & Industry	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	Processing-Using-Memory Systems for Bulk Bitwise Operations	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	Processing-Near-Storage & Processing-Using-Storage	Mohammad Sadrosadati#161/0904	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	Infrastructure for PIM Research & Research Challenges	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	CINM (Cinnamon): A Compilation Infrastructure for Heterogeneous Compute In-Memory and Compute Near-Memory Paradigms	Hamid Farzaneh#338/0124	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	Harnessing PIM Techniques for Accelerating Sum Operations in FPGA-DRAM Architectures	Theocharis Diamantidis#	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	Pitfalls of UPMEM Kernel Development	Krystian Chmielewski#399/5190	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	PAPI: Exploiting Dynamic Parallelism in Large Language Model Decoding with a Processing-In-Memory-Enabled Computing System	Yintao He#258/6414	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference	Yufeng Gu#253/2398	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025	talk	PyGim: An Efficient Graph Neural Network Library for Real Processing-In-Memory Architectures	Christina Giannoula#220/6773	https://events.safari.ethz.ch/asplos25-MCCSys/
+2025b	talk	Memory-Centric Computing Systems	Onur Mutlu#m/OnurMutlu;Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	Processing-Using-Memory (PUM) Systems	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	Functionally-Complete Boolean Logic in Real DRAM Chips	Ismail Emir Yuksel#264/5883	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	Processing-Near-Memory (PNM) Systems: Academia & Industry Developments	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	PIM Architectures for Bioinformatics	Konstantina Koliogeorgi#202/2924	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	PIM Adoption & Programmability	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	Proteus: Achieving High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	SparsePIM: An Efficient HBM-Based PIM Architecture for Sparse Matrix-Vector Multiplications	Taewoon Kang#415/8830	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	Keep it Close, Keep it Secure! Towards Efficient, Secure, and Programmable Memory-Centric Computing	Elaheh Sadredini#180/7917	https://events.safari.ethz.ch/ics25-MCCSys/
+2025b	talk	MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem	Melina Soysal#363/3208	https://events.safari.ethz.ch/ics25-MCCSys/
+2025c	talk	Memory-Centric Computing	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/isca25-MCCSys/
+2025c	talk	A Near-DRAM Accelerator for Compiler-Generated Fully Homomorphic Encryption Applications	Alper Buyuktosunoglu#18/2863	https://events.safari.ethz.ch/isca25-MCCSys/
+2025c	talk	Processing-Using-Memory Systems for Bulk Bitwise Operations	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/isca25-MCCSys/
+2025c	talk	PuDHammer: Experimental Analysis of Read Disturbance Effects of Processing-using-DRAM in Real DRAM Chips	Ismail Emir Yuksel#264/5883	https://events.safari.ethz.ch/isca25-MCCSys/
+2025c	talk	Processing-Near-Memory Architectures: Developments from Industry & Academia	Geraldo F. Oliveira#197/9584	https://events.safari.ethz.ch/isca25-MCCSys/
+2025c	talk	PIMDAL: Mitigating the Memory Bottleneck in Data Analytics using a Real Processing-in-Memory System	Manos Frouzakis#365/8916	https://events.safari.ethz.ch/isca25-MCCSys/
+2025c	talk	Processing-Near-Storage & Processing-Using-Storage	Mohammad Sadrosadati#161/0904	https://events.safari.ethz.ch/isca25-MCCSys/
+2026	talk	Memory-Centric Computing: Solving Memory's Computing Problem	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Processing-using-Memory in Real DRAM Chips	Ismail Emir Yuksel#264/5883	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	MASTODON: Enabling Early-Stage Cross-Stack Simulation for Processing Using Memory Systems	Saugata Ghose#94/7357	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Fault Injection Framework for Processing-using-Memory Architectures	João Paulo Cardoso de Lima#156/5239	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Offloading to CXL Computational Memory	Ada Gavrilovska#76/3229	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Architectural and System Software Support for PIM Integrated Systems	Dongjae Lee#	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory	Nisa Bostanci#293/6888	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-based Long-Context LLM Inference Systems	Kyungmo Koo#28/1074	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Storage-Centric Systems for Genomics and Metagenomics	Nika Mansouri-Ghiasi#205/1623	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026	talk	Conduit: Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives	Rakesh Nadig#320/3430	https://events.safari.ethz.ch/hpca26-MCCSys/
+2026b	talk	Memory-Centric Computing: Solving Memory's Computing Problem	Onur Mutlu#m/OnurMutlu	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	Understanding the Computational Capabilities of Real DRAM Chips and Robustness Issues They Introduce	Ismail Emir Yuksel#264/5883	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	PiDRAM: An FPGA-based Framework for End-to-end Evaluation of Processing-in-DRAM Techniques	Ataberk Olgun#285/5355	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory	Nisa Bostanci#293/6888	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	Fast and Energy-Efficient Databases using Processing-in-Memory	Phillip B. Gibbons#g/PhillipBGibbons	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	DeepFuse: Speculative Load Micro-Op Fusion	Deepanjali Mishra#261/1597	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	Enabling Near-Accelerator Performance With Generic Processing-Using-Memory Architectures	Ryan Wong#198/1917-1	https://ismailemiryuksel.com/mccsys-asplos26/
+2026b	talk	UM-PIM: DRAM-based PIM with Uniform and Shared Memory Space	Yilong Zhao#152/7119-4	https://ismailemiryuksel.com/mccsys-asplos26/
+2026c	talk	Memory-Centric Computing: Recent Advances in Processing-using-DRAM	Ismail Emir Yuksel#264/5883	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Memory-Centric Scaling of LLM Decoding Through Contextual Sparsity	Liu Liu#74/7037-17	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Simulation, Compilation, and Deployment Optimization for Near-DRAM Processing Architectures	Zhenhua Zhu#07/4259-2	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures	Peiming Yang#278/8517	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Storage-Centric System Designs for Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses	Nika Mansouri-Ghiasi#205/1623	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	In-DRAM Signature Generation Using Simultaneous Multiple-Row Activation: An Experimental Study of Off-The-Shelf DRAM Chips	Umut Baser#440/0770	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives	Rakesh Nadig#320/3430	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Efficient Memory Management and Access Mechanisms for CPU-PIM Co-Execution Systems	Yilong Zhao#152/7119-4	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM	Daichi Tokuda#402/6687	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Scaling the Memory Wall: Towards 3D-DRAM-based Accelerators for Efficient Generative Inference	Prashant J. Nair#159/0073	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Acceleration of the Prefiltering and Alignment Phases in MMseqs2 Using the Processing-in-Memory Approach	Mateusz Juszczak#254/4647	https://events.safari.ethz.ch/isca26-MCCSys/
+2026c	talk	Efficient Large Language Model Acceleration Using HBM-Based PIM Architectures	Murali Annavaram#02/5812	https://events.safari.ethz.ch/isca26-MCCSys/
+2026d	paper	Omni-MP: Practical PIM Matrix Mapping for Accelerating LLM Inference on a Real PIM Hardware	Daehyeon Baek#263/7517;Jimyoung Son#402/3598;Jieun Choi#60/8198;Kihyo Moon#239/0111;Minsung Jang#84/10278;Hyojung Lee#60/319	dblp:conf/ics/BaekSCMJL26
+2026d	paper	Memory-Centric Computing: Security Benefits and Challenges of Processing-in-DRAM	Ismail Emir Yuksel#264/5883;Fatma Nisa Bostanci#293/6888;Ataberk Olgun#285/5355;Onur Mutlu#m/OnurMutlu	dblp:conf/ics/YukselBOM26
+2026d	talk	Recent Advances in Processing-using-DRAM	Ismail Emir Yuksel#264/5883	https://ismailemiryuksel.com/mccsys-ics26/
+2026d	talk	SumcheckPIM: An Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs	Chris Sunchae Kim#	https://ismailemiryuksel.com/mccsys-ics26/
+2026d	talk	MVDRAM: Using Real DRAM to Accelerate Matrix-Vector Multiplication in LLM Inference	Tatsuya Kubo#302/1883	https://ismailemiryuksel.com/mccsys-ics26/
+2026d	talk	FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems	Ataberk Olgun#285/5355	https://ismailemiryuksel.com/mccsys-ics26/
+2026d	talk	PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM	Daichi Tokuda#402/6687	https://ismailemiryuksel.com/mccsys-ics26/
+2026d	talk	Storage-Centric Computing	Rakesh Nadig#320/3430	https://ismailemiryuksel.com/mccsys-ics26/
+2026d	talk	Memory-Centric Computing: Solving Computing's Memory Problem	Onur Mutlu#m/OnurMutlu	https://ismailemiryuksel.com/mccsys-ics26/

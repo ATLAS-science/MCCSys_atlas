@@ -1,0 +1,13 @@
+# MCCSys 2026 (7th MCCSys), held with ICS 2026
+# source: dblp (conf/ics); https://ismailemiryuksel.com/mccsys-ics26/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Omni-MP: Practical PIM Matrix Mapping for Accelerating LLM Inference on a Real PIM Hardware | Daehyeon Baek {Daehyeon Baek Dblpcgdxhfbh}; Jimyoung Son {Jimyoung Son Dblpeacxdfji}; Jieun Choi {Jieun Choi Dblpgaxibji}; Kihyo Moon {Kihyo Moon Dblpcdjxabbb}; Minsung Jang {Minsung Jang Dblpiexbachi}; Hyojung Lee {Hyojung Lee Dblpgaxdbj}
+Memory-Centric Computing: Security Benefits and Challenges of Processing-in-DRAM | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}; Fatma Nisa Bostanci {Nisa Bostanci Dblpcjdxgiii}; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Recent Advances in Processing-using-DRAM | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk SumcheckPIM: An Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs | Chris Sunchae Kim
+@talk MVDRAM: Using Real DRAM to Accelerate Matrix-Vector Multiplication in LLM Inference | Tatsuya Kubo {Tatsuya Kubo Dblpdacxbiid}
+@talk FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM | Daichi Tokuda {Daichi Tokuda Dblpeacxggih}
+@talk Storage-Centric Computing | Rakesh Nadig {Rakesh Nadig Dblpdcaxdeda}
+@talk Memory-Centric Computing: Solving Computing's Memory Problem | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}

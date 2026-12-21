@@ -1,0 +1,17 @@
+# MCCSys 2026 (6th MCCSys), held with ISCA 2026
+# source: https://events.safari.ethz.ch/isca26-MCCSys/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Memory-Centric Computing: Recent Advances in Processing-using-DRAM | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk Memory-Centric Scaling of LLM Decoding Through Contextual Sparsity | Liu Liu {Liu Liu Dblphexhadhybh}
+@talk Simulation, Compilation, and Deployment Optimization for Near-DRAM Processing Architectures | Zhenhua Zhu {Zhenhua Zhu Dblpahxecfjyc}
+@talk DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures | Peiming Yang {Peiming Yang Dblpchixifbh}
+@talk Storage-Centric System Designs for Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}
+@talk In-DRAM Signature Generation Using Simultaneous Multiple-Row Activation: An Experimental Study of Off-The-Shelf DRAM Chips | Umut Baser {Umut Baser Dblpeeaxahha}
+@talk Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives | Rakesh Nadig {Rakesh Nadig Dblpdcaxdeda}
+@talk Efficient Memory Management and Access Mechanisms for CPU-PIM Co-Execution Systems | Yilong Zhao {Yilong Zhao Dblpbfcxhbbjye}
+@talk PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM | Daichi Tokuda {Daichi Tokuda Dblpeacxggih}
+@talk Scaling the Memory Wall: Towards 3D-DRAM-based Accelerators for Efficient Generative Inference | Prashant J. Nair {Prashant J. Nair Dblpbfjxaahd}
+@talk FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk Acceleration of the Prefiltering and Alignment Phases in MMseqs2 Using the Processing-in-Memory Approach | Mateusz Juszczak {Mateusz Juszczak Dblpcfexegeh}
+@talk Efficient Large Language Model Acceleration Using HBM-Based PIM Architectures | Murali Annavaram {Murali Annavaram Dblpacxfibc}

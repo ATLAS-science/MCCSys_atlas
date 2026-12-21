@@ -1,0 +1,9 @@
+# One row per edition of MCCSys. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2025	1	asplos	March 30, 2025	Rotterdam, Netherlands	https://events.safari.ethz.ch/asplos25-MCCSys/
+2	2025	2	ics	June 8, 2025	Salt Lake City, UT, USA	https://events.safari.ethz.ch/ics25-MCCSys/
+3	2025	3	isca	June 21, 2025	Tokyo, Japan	https://events.safari.ethz.ch/isca25-MCCSys/
+4	2026	4	hpca	February 1, 2026	Sydney, Australia	https://events.safari.ethz.ch/hpca26-MCCSys/
+5	2026	5	asplos	March 23, 2026	Pittsburgh, PA, USA	https://ismailemiryuksel.com/mccsys-asplos26/
+6	2026	6	isca	June 28, 2026	Raleigh, NC, USA	https://events.safari.ethz.ch/isca26-MCCSys/
+7	2026	7	ics	July 6, 2026	Belfast, UK	https://ismailemiryuksel.com/mccsys-ics26/
