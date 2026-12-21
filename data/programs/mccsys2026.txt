@@ -1,0 +1,14 @@
+# MCCSys 2026 (4th MCCSys), held with HPCA 2026
+# source: https://events.safari.ethz.ch/hpca26-MCCSys/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Memory-Centric Computing: Solving Memory's Computing Problem | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Processing-using-Memory in Real DRAM Chips | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk MASTODON: Enabling Early-Stage Cross-Stack Simulation for Processing Using Memory Systems | Saugata Ghose {Saugata Ghose Dblpjexhdfh}
+@talk Fault Injection Framework for Processing-using-Memory Architectures | João Paulo Cardoso de Lima {João Paulo Cardoso de Lima Dblpbfgxfcdj}
+@talk Offloading to CXL Computational Memory | Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}
+@talk Architectural and System Software Support for PIM Integrated Systems | Dongjae Lee
+@talk Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory | Nisa Bostanci {Nisa Bostanci Dblpcjdxgiii}
+@talk PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-based Long-Context LLM Inference Systems | Kyungmo Koo {Kyungmo Koo Dblpcixbahe}
+@talk Storage-Centric Systems for Genomics and Metagenomics | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}
+@talk Conduit: Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives | Rakesh Nadig {Rakesh Nadig Dblpdcaxdeda}

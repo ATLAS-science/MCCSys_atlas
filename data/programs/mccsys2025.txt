@@ -1,0 +1,15 @@
+# MCCSys 2025 (1st MCCSys), held with ASPLOS 2025
+# source: https://events.safari.ethz.ch/asplos25-MCCSys/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Recent Advances in Processing-in-DRAM | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Processing-Near-Memory Systems: Developments from Academia & Industry | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk Processing-Using-Memory Systems for Bulk Bitwise Operations | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk Processing-Near-Storage & Processing-Using-Storage | Mohammad Sadrosadati {Mohammad Sadrosadati Dblpbgbxajae}
+@talk Infrastructure for PIM Research & Research Challenges | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk CINM (Cinnamon): A Compilation Infrastructure for Heterogeneous Compute In-Memory and Compute Near-Memory Paradigms | Hamid Farzaneh {Hamid Farzaneh Dblpddixabce}
+@talk Harnessing PIM Techniques for Accelerating Sum Operations in FPGA-DRAM Architectures | Theocharis Diamantidis
+@talk Pitfalls of UPMEM Kernel Development | Krystian Chmielewski {Krystian Chmielewski Dblpdjjxfbja}
+@talk PAPI: Exploiting Dynamic Parallelism in Large Language Model Decoding with a Processing-In-Memory-Enabled Computing System | Yintao He {Yintao He Dblpcfixgebe}
+@talk PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference | Yufeng Gu {Yufeng Gu Dblpcfdxcdji}
+@talk PyGim: An Efficient Graph Neural Network Library for Real Processing-In-Memory Architectures | Christina Giannoula {Christina Giannoula Dblpccaxghhd}

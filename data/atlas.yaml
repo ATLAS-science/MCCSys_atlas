@@ -1,0 +1,21 @@
+# Settings of the MCCSys atlas. Read by tools/build_atlas.py.
+id: mccsys
+short: "MCCSys"
+name: "Workshop on Memory-Centric Computing Systems"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/MCCSys_atlas
+site: https://zebozebo702.github.io/MCCSys_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at MCCSys, the Workshop on Memory-Centric Computing Systems:
+  a workshop on computers that calculate right inside the memory, where the data already are, instead of carrying the data to the processor and back. It began in March 2025 with ASPLOS in Rotterdam and meets several times a year, each time with another big conference: ASPLOS, ICS, ISCA and HPCA.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own; most items are talks, read in the programmes of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the co-authors of the talks (the programmes name only the speaker).
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

@@ -1,0 +1,14 @@
+# MCCSys 2025 (2nd MCCSys), held with ICS 2025
+# source: https://events.safari.ethz.ch/ics25-MCCSys/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Memory-Centric Computing Systems | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk Processing-Using-Memory (PUM) Systems | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk Functionally-Complete Boolean Logic in Real DRAM Chips | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk Processing-Near-Memory (PNM) Systems: Academia & Industry Developments | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk PIM Architectures for Bioinformatics | Konstantina Koliogeorgi {Konstantina Koliogeorgi Dblpcacxcjce}
+@talk PIM Adoption & Programmability | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk Proteus: Achieving High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@talk SparsePIM: An Efficient HBM-Based PIM Architecture for Sparse Matrix-Vector Multiplications | Taewoon Kang {Taewoon Kang Dblpebfxiida}
+@talk Keep it Close, Keep it Secure! Towards Efficient, Secure, and Programmable Memory-Centric Computing | Elaheh Sadredini {Elaheh Sadredini Dblpbiaxhjbh}
+@talk MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem | Melina Soysal {Melina Soysal Dblpdgdxdcai}

@@ -1,0 +1,12 @@
+# MCCSys 2026 (5th MCCSys), held with ASPLOS 2026
+# source: https://ismailemiryuksel.com/mccsys-asplos26/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Memory-Centric Computing: Solving Memory's Computing Problem | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Understanding the Computational Capabilities of Real DRAM Chips and Robustness Issues They Introduce | Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid}
+@talk PiDRAM: An FPGA-based Framework for End-to-end Evaluation of Processing-in-DRAM Techniques | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}
+@talk Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory | Nisa Bostanci {Nisa Bostanci Dblpcjdxgiii}
+@talk Fast and Energy-Efficient Databases using Processing-in-Memory | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+@talk DeepFuse: Speculative Load Micro-Op Fusion | Deepanjali Mishra {Deepanjali Mishra Dblpcgbxbfjh}
+@talk Enabling Near-Accelerator Performance With Generic Processing-Using-Memory Architectures | Ryan Wong {Ryan Wong Dblpbjixbjbhyb}
+@talk UM-PIM: DRAM-based PIM with Uniform and Shared Memory Space | Yilong Zhao {Yilong Zhao Dblpbfcxhbbjye}
