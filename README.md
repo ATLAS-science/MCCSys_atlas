@@ -1,6 +1,6 @@
 # MCCSys Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/MCCSys_atlas/**
+**Open the atlas: https://atlas-science.github.io/MCCSys_atlas/**
 
 A map of the people of **MCCSys, the Workshop on Memory-Centric Computing Systems**: a workshop on computers that calculate right inside the memory, where the data already are, instead of carrying the data to the processor and back.
 
