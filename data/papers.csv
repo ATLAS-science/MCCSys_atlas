@@ -1,69 +1,69 @@
-edition,year,kind,title,people,session,programme
-1,2025,talk,Recent Advances in Processing-in-DRAM,Onur Mutlu,,mccsys2025.txt
-1,2025,talk,Processing-Near-Memory Systems: Developments from Academia & Industry,Geraldo F. Oliveira,,mccsys2025.txt
-1,2025,talk,Processing-Using-Memory Systems for Bulk Bitwise Operations,Geraldo F. Oliveira,,mccsys2025.txt
-1,2025,talk,Processing-Near-Storage & Processing-Using-Storage,Mohammad Sadrosadati,,mccsys2025.txt
-1,2025,talk,Infrastructure for PIM Research & Research Challenges,Geraldo F. Oliveira,,mccsys2025.txt
-1,2025,talk,CINM (Cinnamon): A Compilation Infrastructure for Heterogeneous Compute In-Memory and Compute Near-Memory Paradigms,Hamid Farzaneh,,mccsys2025.txt
-1,2025,talk,Harnessing PIM Techniques for Accelerating Sum Operations in FPGA-DRAM Architectures,Theocharis Diamantidis,,mccsys2025.txt
-1,2025,talk,Pitfalls of UPMEM Kernel Development,Krystian Chmielewski,,mccsys2025.txt
-1,2025,talk,PAPI: Exploiting Dynamic Parallelism in Large Language Model Decoding with a Processing-In-Memory-Enabled Computing System,Yintao He,,mccsys2025.txt
-1,2025,talk,PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference,Yufeng Gu,,mccsys2025.txt
-1,2025,talk,PyGim: An Efficient Graph Neural Network Library for Real Processing-In-Memory Architectures,Christina Giannoula,,mccsys2025.txt
-2,2025,talk,Memory-Centric Computing Systems,Onur Mutlu; Geraldo F. Oliveira,,mccsys2025b.txt
-2,2025,talk,Processing-Using-Memory (PUM) Systems,Geraldo F. Oliveira,,mccsys2025b.txt
-2,2025,talk,Functionally-Complete Boolean Logic in Real DRAM Chips,Ismail Emir Yuksel,,mccsys2025b.txt
-2,2025,talk,Processing-Near-Memory (PNM) Systems: Academia & Industry Developments,Geraldo F. Oliveira,,mccsys2025b.txt
-2,2025,talk,PIM Architectures for Bioinformatics,Konstantina Koliogeorgi,,mccsys2025b.txt
-2,2025,talk,PIM Adoption & Programmability,Geraldo F. Oliveira,,mccsys2025b.txt
-2,2025,talk,"Proteus: Achieving High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic",Geraldo F. Oliveira,,mccsys2025b.txt
-2,2025,talk,SparsePIM: An Efficient HBM-Based PIM Architecture for Sparse Matrix-Vector Multiplications,Taewoon Kang,,mccsys2025b.txt
-2,2025,talk,"Keep it Close, Keep it Secure! Towards Efficient, Secure, and Programmable Memory-Centric Computing",Elaheh Sadredini,,mccsys2025b.txt
-2,2025,talk,MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem,Melina Soysal,,mccsys2025b.txt
-3,2025,talk,Memory-Centric Computing,Onur Mutlu,,mccsys2025c.txt
-3,2025,talk,A Near-DRAM Accelerator for Compiler-Generated Fully Homomorphic Encryption Applications,Alper Buyuktosunoglu,,mccsys2025c.txt
-3,2025,talk,Processing-Using-Memory Systems for Bulk Bitwise Operations,Geraldo F. Oliveira,,mccsys2025c.txt
-3,2025,talk,PuDHammer: Experimental Analysis of Read Disturbance Effects of Processing-using-DRAM in Real DRAM Chips,Ismail Emir Yuksel,,mccsys2025c.txt
-3,2025,talk,Processing-Near-Memory Architectures: Developments from Industry & Academia,Geraldo F. Oliveira,,mccsys2025c.txt
-3,2025,talk,PIMDAL: Mitigating the Memory Bottleneck in Data Analytics using a Real Processing-in-Memory System,Manos Frouzakis,,mccsys2025c.txt
-3,2025,talk,Processing-Near-Storage & Processing-Using-Storage,Mohammad Sadrosadati,,mccsys2025c.txt
-4,2026,talk,Memory-Centric Computing: Solving Memory's Computing Problem,Onur Mutlu,,mccsys2026.txt
-4,2026,talk,Processing-using-Memory in Real DRAM Chips,Ismail Emir Yuksel,,mccsys2026.txt
-4,2026,talk,MASTODON: Enabling Early-Stage Cross-Stack Simulation for Processing Using Memory Systems,Saugata Ghose,,mccsys2026.txt
-4,2026,talk,Fault Injection Framework for Processing-using-Memory Architectures,João Paulo Cardoso de Lima,,mccsys2026.txt
-4,2026,talk,Offloading to CXL Computational Memory,Ada Gavrilovska,,mccsys2026.txt
-4,2026,talk,Architectural and System Software Support for PIM Integrated Systems,Dongjae Lee,,mccsys2026.txt
-4,2026,talk,Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory,Nisa Bostanci,,mccsys2026.txt
-4,2026,talk,PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-based Long-Context LLM Inference Systems,Kyungmo Koo,,mccsys2026.txt
-4,2026,talk,Storage-Centric Systems for Genomics and Metagenomics,Nika Mansouri-Ghiasi,,mccsys2026.txt
-4,2026,talk,Conduit: Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives,Rakesh Nadig,,mccsys2026.txt
-5,2026,talk,Memory-Centric Computing: Solving Memory's Computing Problem,Onur Mutlu,,mccsys2026b.txt
-5,2026,talk,Understanding the Computational Capabilities of Real DRAM Chips and Robustness Issues They Introduce,Ismail Emir Yuksel,,mccsys2026b.txt
-5,2026,talk,PiDRAM: An FPGA-based Framework for End-to-end Evaluation of Processing-in-DRAM Techniques,Ataberk Olgun,,mccsys2026b.txt
-5,2026,talk,Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory,Nisa Bostanci,,mccsys2026b.txt
-5,2026,talk,Fast and Energy-Efficient Databases using Processing-in-Memory,Phillip B. Gibbons,,mccsys2026b.txt
-5,2026,talk,DeepFuse: Speculative Load Micro-Op Fusion,Deepanjali Mishra,,mccsys2026b.txt
-5,2026,talk,Enabling Near-Accelerator Performance With Generic Processing-Using-Memory Architectures,Ryan Wong,,mccsys2026b.txt
-5,2026,talk,UM-PIM: DRAM-based PIM with Uniform and Shared Memory Space,Yilong Zhao,,mccsys2026b.txt
-6,2026,talk,Memory-Centric Computing: Recent Advances in Processing-using-DRAM,Ismail Emir Yuksel,,mccsys2026c.txt
-6,2026,talk,Memory-Centric Scaling of LLM Decoding Through Contextual Sparsity,Liu Liu,,mccsys2026c.txt
-6,2026,talk,"Simulation, Compilation, and Deployment Optimization for Near-DRAM Processing Architectures",Zhenhua Zhu,,mccsys2026c.txt
-6,2026,talk,DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures,Peiming Yang,,mccsys2026c.txt
-6,2026,talk,"Storage-Centric System Designs for Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses",Nika Mansouri-Ghiasi,,mccsys2026c.txt
-6,2026,talk,In-DRAM Signature Generation Using Simultaneous Multiple-Row Activation: An Experimental Study of Off-The-Shelf DRAM Chips,Umut Baser,,mccsys2026c.txt
-6,2026,talk,Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives,Rakesh Nadig,,mccsys2026c.txt
-6,2026,talk,Efficient Memory Management and Access Mechanisms for CPU-PIM Co-Execution Systems,Yilong Zhao,,mccsys2026c.txt
-6,2026,talk,PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM,Daichi Tokuda,,mccsys2026c.txt
-6,2026,talk,Scaling the Memory Wall: Towards 3D-DRAM-based Accelerators for Efficient Generative Inference,Prashant J. Nair,,mccsys2026c.txt
-6,2026,talk,FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems,Ataberk Olgun,,mccsys2026c.txt
-6,2026,talk,Acceleration of the Prefiltering and Alignment Phases in MMseqs2 Using the Processing-in-Memory Approach,Mateusz Juszczak,,mccsys2026c.txt
-6,2026,talk,Efficient Large Language Model Acceleration Using HBM-Based PIM Architectures,Murali Annavaram,,mccsys2026c.txt
-7,2026,paper,Omni-MP: Practical PIM Matrix Mapping for Accelerating LLM Inference on a Real PIM Hardware,Daehyeon Baek; Jimyoung Son; Jieun Choi; Kihyo Moon; Minsung Jang; Hyojung Lee,,mccsys2026d.txt
-7,2026,paper,Memory-Centric Computing: Security Benefits and Challenges of Processing-in-DRAM,Ismail Emir Yuksel; Nisa Bostanci; Ataberk Olgun; Onur Mutlu,,mccsys2026d.txt
-7,2026,talk,Recent Advances in Processing-using-DRAM,Ismail Emir Yuksel,,mccsys2026d.txt
-7,2026,talk,SumcheckPIM: An Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs,Chris Sunchae Kim,,mccsys2026d.txt
-7,2026,talk,MVDRAM: Using Real DRAM to Accelerate Matrix-Vector Multiplication in LLM Inference,Tatsuya Kubo,,mccsys2026d.txt
-7,2026,talk,FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems,Ataberk Olgun,,mccsys2026d.txt
-7,2026,talk,PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM,Daichi Tokuda,,mccsys2026d.txt
-7,2026,talk,Storage-Centric Computing,Rakesh Nadig,,mccsys2026d.txt
-7,2026,talk,Memory-Centric Computing: Solving Computing's Memory Problem,Onur Mutlu,,mccsys2026d.txt
+edition,year,kind,title,people,session,track,programme
+1,2025,talk,Recent Advances in Processing-in-DRAM,Onur Mutlu,,,mccsys2025.txt
+1,2025,talk,Processing-Near-Memory Systems: Developments from Academia & Industry,Geraldo F. Oliveira,,,mccsys2025.txt
+1,2025,talk,Processing-Using-Memory Systems for Bulk Bitwise Operations,Geraldo F. Oliveira,,,mccsys2025.txt
+1,2025,talk,Processing-Near-Storage & Processing-Using-Storage,Mohammad Sadrosadati,,,mccsys2025.txt
+1,2025,talk,Infrastructure for PIM Research & Research Challenges,Geraldo F. Oliveira,,,mccsys2025.txt
+1,2025,talk,CINM (Cinnamon): A Compilation Infrastructure for Heterogeneous Compute In-Memory and Compute Near-Memory Paradigms,Hamid Farzaneh,,,mccsys2025.txt
+1,2025,talk,Harnessing PIM Techniques for Accelerating Sum Operations in FPGA-DRAM Architectures,Theocharis Diamantidis,,,mccsys2025.txt
+1,2025,talk,Pitfalls of UPMEM Kernel Development,Krystian Chmielewski,,,mccsys2025.txt
+1,2025,talk,PAPI: Exploiting Dynamic Parallelism in Large Language Model Decoding with a Processing-In-Memory-Enabled Computing System,Yintao He,,,mccsys2025.txt
+1,2025,talk,PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference,Yufeng Gu,,,mccsys2025.txt
+1,2025,talk,PyGim: An Efficient Graph Neural Network Library for Real Processing-In-Memory Architectures,Christina Giannoula,,,mccsys2025.txt
+2,2025,talk,Memory-Centric Computing Systems,Onur Mutlu; Geraldo F. Oliveira,,,mccsys2025b.txt
+2,2025,talk,Processing-Using-Memory (PUM) Systems,Geraldo F. Oliveira,,,mccsys2025b.txt
+2,2025,talk,Functionally-Complete Boolean Logic in Real DRAM Chips,Ismail Emir Yuksel,,,mccsys2025b.txt
+2,2025,talk,Processing-Near-Memory (PNM) Systems: Academia & Industry Developments,Geraldo F. Oliveira,,,mccsys2025b.txt
+2,2025,talk,PIM Architectures for Bioinformatics,Konstantina Koliogeorgi,,,mccsys2025b.txt
+2,2025,talk,PIM Adoption & Programmability,Geraldo F. Oliveira,,,mccsys2025b.txt
+2,2025,talk,"Proteus: Achieving High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic",Geraldo F. Oliveira,,,mccsys2025b.txt
+2,2025,talk,SparsePIM: An Efficient HBM-Based PIM Architecture for Sparse Matrix-Vector Multiplications,Taewoon Kang,,,mccsys2025b.txt
+2,2025,talk,"Keep it Close, Keep it Secure! Towards Efficient, Secure, and Programmable Memory-Centric Computing",Elaheh Sadredini,,,mccsys2025b.txt
+2,2025,talk,MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem,Melina Soysal,,,mccsys2025b.txt
+3,2025,talk,Memory-Centric Computing,Onur Mutlu,,,mccsys2025c.txt
+3,2025,talk,A Near-DRAM Accelerator for Compiler-Generated Fully Homomorphic Encryption Applications,Alper Buyuktosunoglu,,,mccsys2025c.txt
+3,2025,talk,Processing-Using-Memory Systems for Bulk Bitwise Operations,Geraldo F. Oliveira,,,mccsys2025c.txt
+3,2025,talk,PuDHammer: Experimental Analysis of Read Disturbance Effects of Processing-using-DRAM in Real DRAM Chips,Ismail Emir Yuksel,,,mccsys2025c.txt
+3,2025,talk,Processing-Near-Memory Architectures: Developments from Industry & Academia,Geraldo F. Oliveira,,,mccsys2025c.txt
+3,2025,talk,PIMDAL: Mitigating the Memory Bottleneck in Data Analytics using a Real Processing-in-Memory System,Manos Frouzakis,,,mccsys2025c.txt
+3,2025,talk,Processing-Near-Storage & Processing-Using-Storage,Mohammad Sadrosadati,,,mccsys2025c.txt
+4,2026,talk,Memory-Centric Computing: Solving Memory's Computing Problem,Onur Mutlu,,,mccsys2026.txt
+4,2026,talk,Processing-using-Memory in Real DRAM Chips,Ismail Emir Yuksel,,,mccsys2026.txt
+4,2026,talk,MASTODON: Enabling Early-Stage Cross-Stack Simulation for Processing Using Memory Systems,Saugata Ghose,,,mccsys2026.txt
+4,2026,talk,Fault Injection Framework for Processing-using-Memory Architectures,João Paulo Cardoso de Lima,,,mccsys2026.txt
+4,2026,talk,Offloading to CXL Computational Memory,Ada Gavrilovska,,,mccsys2026.txt
+4,2026,talk,Architectural and System Software Support for PIM Integrated Systems,Dongjae Lee,,,mccsys2026.txt
+4,2026,talk,Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory,Nisa Bostanci,,,mccsys2026.txt
+4,2026,talk,PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-based Long-Context LLM Inference Systems,Kyungmo Koo,,,mccsys2026.txt
+4,2026,talk,Storage-Centric Systems for Genomics and Metagenomics,Nika Mansouri-Ghiasi,,,mccsys2026.txt
+4,2026,talk,Conduit: Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives,Rakesh Nadig,,,mccsys2026.txt
+5,2026,talk,Memory-Centric Computing: Solving Memory's Computing Problem,Onur Mutlu,,,mccsys2026b.txt
+5,2026,talk,Understanding the Computational Capabilities of Real DRAM Chips and Robustness Issues They Introduce,Ismail Emir Yuksel,,,mccsys2026b.txt
+5,2026,talk,PiDRAM: An FPGA-based Framework for End-to-end Evaluation of Processing-in-DRAM Techniques,Ataberk Olgun,,,mccsys2026b.txt
+5,2026,talk,Revisiting Main Memory-Based Covert and Side Channel Attacks in the Context of Processing-in-Memory,Nisa Bostanci,,,mccsys2026b.txt
+5,2026,talk,Fast and Energy-Efficient Databases using Processing-in-Memory,Phillip B. Gibbons,,,mccsys2026b.txt
+5,2026,talk,DeepFuse: Speculative Load Micro-Op Fusion,Deepanjali Mishra,,,mccsys2026b.txt
+5,2026,talk,Enabling Near-Accelerator Performance With Generic Processing-Using-Memory Architectures,Ryan Wong,,,mccsys2026b.txt
+5,2026,talk,UM-PIM: DRAM-based PIM with Uniform and Shared Memory Space,Yilong Zhao,,,mccsys2026b.txt
+6,2026,talk,Memory-Centric Computing: Recent Advances in Processing-using-DRAM,Ismail Emir Yuksel,,,mccsys2026c.txt
+6,2026,talk,Memory-Centric Scaling of LLM Decoding Through Contextual Sparsity,Liu Liu,,,mccsys2026c.txt
+6,2026,talk,"Simulation, Compilation, and Deployment Optimization for Near-DRAM Processing Architectures",Zhenhua Zhu,,,mccsys2026c.txt
+6,2026,talk,DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures,Peiming Yang,,,mccsys2026c.txt
+6,2026,talk,"Storage-Centric System Designs for Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses",Nika Mansouri-Ghiasi,,,mccsys2026c.txt
+6,2026,talk,In-DRAM Signature Generation Using Simultaneous Multiple-Row Activation: An Experimental Study of Off-The-Shelf DRAM Chips,Umut Baser,,,mccsys2026c.txt
+6,2026,talk,Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives,Rakesh Nadig,,,mccsys2026c.txt
+6,2026,talk,Efficient Memory Management and Access Mechanisms for CPU-PIM Co-Execution Systems,Yilong Zhao,,,mccsys2026c.txt
+6,2026,talk,PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM,Daichi Tokuda,,,mccsys2026c.txt
+6,2026,talk,Scaling the Memory Wall: Towards 3D-DRAM-based Accelerators for Efficient Generative Inference,Prashant J. Nair,,,mccsys2026c.txt
+6,2026,talk,FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems,Ataberk Olgun,,,mccsys2026c.txt
+6,2026,talk,Acceleration of the Prefiltering and Alignment Phases in MMseqs2 Using the Processing-in-Memory Approach,Mateusz Juszczak,,,mccsys2026c.txt
+6,2026,talk,Efficient Large Language Model Acceleration Using HBM-Based PIM Architectures,Murali Annavaram,,,mccsys2026c.txt
+7,2026,paper,Omni-MP: Practical PIM Matrix Mapping for Accelerating LLM Inference on a Real PIM Hardware,Daehyeon Baek; Jimyoung Son; Jieun Choi; Kihyo Moon; Minsung Jang; Hyojung Lee,,,mccsys2026d.txt
+7,2026,paper,Memory-Centric Computing: Security Benefits and Challenges of Processing-in-DRAM,Ismail Emir Yuksel; Nisa Bostanci; Ataberk Olgun; Onur Mutlu,,,mccsys2026d.txt
+7,2026,talk,Recent Advances in Processing-using-DRAM,Ismail Emir Yuksel,,,mccsys2026d.txt
+7,2026,talk,SumcheckPIM: An Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs,Chris Sunchae Kim,,,mccsys2026d.txt
+7,2026,talk,MVDRAM: Using Real DRAM to Accelerate Matrix-Vector Multiplication in LLM Inference,Tatsuya Kubo,,,mccsys2026d.txt
+7,2026,talk,FPGA-Based Frameworks to Enable Fundamentally Better Computing Systems,Ataberk Olgun,,,mccsys2026d.txt
+7,2026,talk,PuDGhost: Interference from Non-Operand Data in Processing-using-DRAM,Daichi Tokuda,,,mccsys2026d.txt
+7,2026,talk,Storage-Centric Computing,Rakesh Nadig,,,mccsys2026d.txt
+7,2026,talk,Memory-Centric Computing: Solving Computing's Memory Problem,Onur Mutlu,,,mccsys2026d.txt
